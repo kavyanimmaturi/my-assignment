@@ -91,10 +91,9 @@ src/
 ├── App.jsx
 └── main.jsx
 
-## Links :
+## Link :
 
-    Project Link -> 
-    Github Link -> 
+    Github Link -> https://github.com/kavyanimmaturi/my-assignment.git
 
 ## How I started the project in Visual Studio: 
 
