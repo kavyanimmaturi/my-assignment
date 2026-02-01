@@ -1,0 +1,10 @@
+.App{
+    display:flex;
+    overflow-y: scroll;
+    max-height: max-content;
+}
+.second-part{
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+}
